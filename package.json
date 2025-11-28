@@ -1,0 +1,25 @@
+{
+  "name": "wp-advanced-mcp",
+  "version": "1.0.0",
+  "description": "WordPress MCP server for database, WP-CLI, and advanced operations",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "wp-advanced-mcp": "./server.js"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Akungapaul/wp-advanced-mcp.git"
+  },
+  "keywords": ["wordpress", "mcp", "database", "wp-cli", "advanced"],
+  "author": "Akungapaul",
+  "license": "MIT",
+  "dependencies": {
+    "@akungapaul/wp-mcp-shared": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.24.1"
+  }
+}
